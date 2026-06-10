@@ -84,7 +84,7 @@ Env vars are managed independently on each provider. `.env.local` stays on Verce
 
 ## Version requirement
 
-This template requires `mcp-use >= 1.25.0`, which introduced the Next.js drop-in features (`--mcp-dir` flag, auto-shim, widget dedupe). See the [v1.25.0 changelog](https://manufact.com/docs/typescript/changelog/changelog#v1-25-0) for details.
+This template requires `mcp-use >= 1.25.0`, which introduced the Next.js drop-in features (`--mcp-dir` flag, auto-shim, widget dedupe). See the [v1.25.0 changelog](https://manufact.com/docs/typescript/changelog/changelog?utm_source=next-js-mcp-app-template&utm_medium=template&utm_content=readme#v1-25-0) for details.
 
 ```bash
 npm install mcp-use@latest

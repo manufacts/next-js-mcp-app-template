@@ -46,7 +46,7 @@ export function StarterPage({
         <div className="flex flex-col items-center gap-4 sm:flex-row">
           <a
             className="flex h-10 w-full items-center justify-center gap-2 whitespace-nowrap rounded-full border border-solid border-transparent bg-foreground px-4 text-sm font-medium text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] sm:h-12 sm:w-auto sm:px-5 sm:text-base"
-            href="https://manufact.com"
+            href="https://manufact.com?utm_source=next-js-mcp-app-template&utm_medium=template&utm_content=deploy-button"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -84,7 +84,7 @@ export function StarterPage({
         </a>
         <a
           className="flex items-center gap-2 text-sm hover:underline hover:underline-offset-4"
-          href="https://manufact.com"
+          href="https://manufact.com?utm_source=next-js-mcp-app-template&utm_medium=template&utm_content=footer"
           target="_blank"
           rel="noopener noreferrer"
         >
